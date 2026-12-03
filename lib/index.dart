@@ -11,12 +11,16 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import 'homepage/presentation/categories/behind-the-scenes/why_goyerv_dose_not_use_warehouses.dart';
+import 'homepage/presentation/categories/current-affairs/cabin_bags.dart';
 import 'homepage/presentation/categories/current-affairs/europe_platform_work_directive.dart';
 import 'homepage/presentation/categories/current-affairs/governments_begin_scrutinizing_logistics_networks.dart';
+import 'homepage/presentation/categories/current-affairs/new_fee_on_low_value_imports.dart';
 import 'homepage/presentation/categories/current-affairs/schengen_new_entry_system.dart';
 import 'homepage/presentation/categories/current-affairs/tsa_enforcement_changes.dart';
+import 'homepage/presentation/categories/economic-impact-and-access/a_short_guide_to_telling_customs_the_truth.dart';
 import 'homepage/presentation/categories/economic-impact-and-access/helping_underserved_communities.dart' show HelpingUnderServedCommunities;
 import 'homepage/presentation/categories/economic-impact-and-access/side_hustle_to_main_hustle.dart';
+import 'homepage/presentation/categories/economic-impact-and-access/the_line_between_a_gift_and_a_job.dart';
 import 'homepage/presentation/categories/sustainability-and-innovation/goyerv_is_green.dart';
 import 'homepage/presentation/categories/vision-philosophy/the_rise_of_peer_logistics.dart';
 import 'homepage/presentation/categories/vision-philosophy/we_are_a_movement.dart';
@@ -71,6 +75,15 @@ class _GoyervBulletinState extends State<GoyervBulletin> {
             } else 
             if (state.pathParameters['path'] == "side-hustle-to-main-hustle") {
               return const SideHustleToMainHustle();
+           
+            } else
+            if (state.pathParameters['path'] == "the-line-between-a-gift-and-a-job") {
+              return const TheLineBetweenAGiftAndAJob();
+            
+            } else
+            if (state.pathParameters['path'] == "a-short-guide-to-telling-customs-the-truth") {
+              return const AShortGuideToTellingCustomsTheTruth();
+            
             }
 
             return const Homepage();
@@ -100,6 +113,7 @@ class _GoyervBulletinState extends State<GoyervBulletin> {
                 
               case "we-are-a-movement":
                 return const WeAreAMovement();
+
               default:
                 return const Homepage();
             }
@@ -123,6 +137,12 @@ class _GoyervBulletinState extends State<GoyervBulletin> {
            
               case "tsa-enforcement-changes":
                 return const TSAEnforcementChanges();
+
+              case "cabin-bags":
+                return const CabinBags();
+
+              case "new-fee-on-low-value-imports":
+                return const NewFeeOnLowValueImports();
            
               default:
                 return const Homepage();

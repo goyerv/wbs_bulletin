@@ -130,7 +130,7 @@ class _WhyGoyervDoesNotUseWarehousesState extends State<WhyGoyervDoesNotUseWareh
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'July 14, 2025 • 2 min read',
+                            'July 14th, 2025 • 2 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

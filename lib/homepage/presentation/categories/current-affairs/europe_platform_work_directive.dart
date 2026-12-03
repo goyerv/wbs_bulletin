@@ -130,7 +130,7 @@ class _EuropePlatformWorkDirectiveState extends State<EuropePlatformWorkDirectiv
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'September 1, 2025 • 4 min read',
+                            'September 1st, 2025 • 4 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

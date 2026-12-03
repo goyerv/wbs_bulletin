@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+ xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+ xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+
+<url>
+    <loc>https://bulletin.goyerv.com/</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2026-03-10T08:00:00+00:00</news:publication_date>
+        <news:title>Bulletin Home</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/behind-the-scenes/why-goyerv-does-not-use-warehouses.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-07-14T08:00:00+00:00</news:publication_date>
+        <news:title>Why Goyerv Does Not Use Warehouses</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/economic-impact-and-access/helping-underserved-communities.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-05-26T08:00:00+00:00</news:publication_date>
+        <news:title>Helping Underserved Communities</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/sustainability-and-innovation/goyerv-is-green.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-08-15T08:00:00+00:00</news:publication_date>
+        <news:title>Goyerv Is Green</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/vision-and-philosophy/the-rise-of-peer-logistics.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-04-11T08:00:00+00:00</news:publication_date>
+        <news:title>The Rise of Peer Logistics</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/vision-and-philosophy/we-are-a-movement.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-03-14T08:00:00+00:00</news:publication_date>
+        <news:title>We Are a Movement</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/current-affairs/europe-platform-work-directive.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-09-01T08:00:00+00:00</news:publication_date>
+        <news:title>Europe Platform Work Directive</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/current-affairs/governments-begin-scrutinizing-logistics-networks.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-12-22T08:00:00+00:00</news:publication_date>
+        <news:title>Governments Begin Scrutinizing Logistics Networks</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/current-affairs/tsa-enforcement-changes.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-10-28T08:00:00+00:00</news:publication_date>
+        <news:title>TSA Enforcement Changes</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/economic-impact-and-access/side-hustle-to-main-hustle.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2025-10-20T08:00:00+00:00</news:publication_date>
+        <news:title>Side Hustle to Main Hustle</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/current-affairs/cabin-bags.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2026-06-16T08:00:00+00:00</news:publication_date>
+        <news:title>EU Moves Toward Free Cabin Bags</news:title>
+    </news:news>
+</url>
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/current-affairs/new-fee-on-low-value-imports.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2026-02-14T08:00:00+00:00</news:publication_date>
+        <news:title>EU Introduces New €3 Fee on Low-Value Imports</news:title>
+    </news:news>
+</url>
+
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/economic-impact-and-access/a-short-guide-to-telling-customs-the-truth.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2026-08-20T08:00:00+00:00</news:publication_date>
+        <news:title>A Short Guide to Telling Customs the Truth</news:title>
+    </news:news>
+</url>
+
+
+<url>
+    <loc>https://bulletin.goyerv.com/articles/economic-impact-and-access/the-line-between-a-gift-and-a-job.html</loc>
+    <news:news>
+        <news:publication>
+            <news:name>Goyerv Bulletin</news:name>
+            <news:language>en</news:language>
+        </news:publication>
+        <news:publication_date>2026-12-1T08:00:00+00:00</news:publication_date>
+        <news:title>The Line Between a Gift and a Job</news:title>
+    </news:news>
+</url>
+
+
+</urlset>

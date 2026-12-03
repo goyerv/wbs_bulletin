@@ -130,7 +130,7 @@ class _GovernmentsBeginScrutinizingLogisticsNetworksState extends State<Governme
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'December 22, 2025 • 2 min read',
+                            'December 22nd, 2025 • 2 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],
