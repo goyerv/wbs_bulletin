@@ -130,7 +130,7 @@ class _SideHustleToMainHustleState extends State<SideHustleToMainHustle> {
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'October 20, 2025 • 4 min read',
+                            'October 20th, 2025 • 4 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

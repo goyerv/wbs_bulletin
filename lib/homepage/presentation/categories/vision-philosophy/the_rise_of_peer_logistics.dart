@@ -130,7 +130,7 @@ class _TheRiseOfPeerLogisticsState extends State<TheRiseOfPeerLogistics> {
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'May 12, 2025 • 4 min read',
+                            'May 12th, 2025 • 4 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

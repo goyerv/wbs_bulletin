@@ -134,7 +134,7 @@ class _GoyervIsGreenState extends State<GoyervIsGreen> {
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'August 15, 2025 • 4 min read',
+                            'August 15th, 2025 • 4 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],

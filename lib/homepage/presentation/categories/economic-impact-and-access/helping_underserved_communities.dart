@@ -128,7 +128,7 @@ class _HelpingUnderServedCommunitiesState extends State<HelpingUnderServedCommun
                           Icon(Icons.calendar_today_outlined, size: 14, color: Colors.grey),
                           SizedBox(width: 4),
                           Text(
-                            'May 26, 2025 • 2 min read',
+                            'May 26th, 2025 • 2 min read',
                             style: TextStyle(color: Colors.grey, fontSize: 12),
                           ),
                         ],
